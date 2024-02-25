@@ -2,17 +2,19 @@
 
 如果你不熟悉docker，可以跟随本教程安装portainer，并且使用webui部署openbmclapi
 
-# 1. 安装Docker
+# 安装
+
+## 1. 安装Docker
 答案略
 
-# 2. 安装portainer
+## 2. 安装portainer
 ```bash
 docker volume create portainer_data
 docker run -d -p 8000:8000 -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce:latest
 ```
 访问`https://localhost:9443`并且设置初始密码
 
-# 3. 创建持久化存储卷
+## 3. 创建持久化存储卷
 1. 左侧菜单找到Volumes
 
 ![image](https://github.com/bangbang93/openbmclapi/assets/3430784/2b7693d5-d5b2-464a-a05d-e371265daab5)
@@ -24,7 +26,7 @@ docker run -d -p 8000:8000 -p 9443:9443 --name portainer --restart=always -v /va
 
 4. 点击"Create Volume"
 
-# 4. 部署OpenBMCLAPI
+## 4. 部署OpenBMCLAPI
 1. 左侧菜单找到Containers
 2. 右上角 Add Container
 3. 填写名称、镜像和端口映射
