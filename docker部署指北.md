@@ -30,7 +30,7 @@ docker run -d -p 8000:8000 -p 9443:9443 --name portainer --restart=always -v /va
 3. 填写名称、镜像和端口映射
 
 ![image](https://github.com/bangbang93/openbmclapi/assets/3430784/435634db-9425-43ae-8f2f-2072bcdbb1aa)
-4. 高级设置中挂载上一步创建的volume
+4. 高级设置中挂载上一步创建的volume到容器的`/opt/openbmclapi/cache`目录
 
 ![image](https://github.com/bangbang93/openbmclapi/assets/3430784/8fe181c7-c2aa-493b-9f85-cad5e1293e8e)
 
