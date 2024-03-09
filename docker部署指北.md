@@ -5,7 +5,13 @@
 # 安装
 
 ## 1. 安装Docker
-答案略
+参考<https://help.mirrors.cernet.edu.cn/docker-ce/>
+
+### TLDR
+```bash
+export DOWNLOAD_URL="https://mirrors.cernet.edu.cn/docker-ce"
+curl -fsSL https://get.docker.com/ | sudo -E sh
+```
 
 ## 2. 安装portainer
 ```bash
